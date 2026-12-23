@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zarnisapps.github.io/calcfin-studio/sitemap.xml
